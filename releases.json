@@ -1,0 +1,857 @@
+[
+  {
+    "version": "2.7.1",
+    "date": "2026-12-25",
+    "era": "Emage AI",
+    "title": {
+      "vi": "File ảnh có nhãn AI, ít chữ lạ trên áo hơn",
+      "en": "AI label inside the file, fewer stray letters"
+    },
+    "items": {
+      "vi": [
+        {
+          "tag": "Mới",
+          "text": "Ảnh tạo trong Studio và ảnh Upscale có sẵn nhãn nguồn AI trong file."
+        },
+        {
+          "tag": "Sửa lỗi",
+          "text": "Giảm việc AI tự thêm chữ, số hoặc logo không có trên món đồ."
+        },
+        {
+          "tag": "Sửa lỗi",
+          "text": "Giảm việc Đổi Pose lấy nhầm người trong ảnh bối cảnh."
+        },
+        {
+          "tag": "Sửa lỗi",
+          "text": "Packshot làm theo món được nhắc trong ô ghi chú."
+        },
+        {
+          "tag": "Tốt hơn",
+          "text": "Trang chủ dùng ảnh người mẫu AI Sienna."
+        }
+      ],
+      "en": [
+        {
+          "tag": "New",
+          "text": "Studio and upscaled photos now carry an AI source label inside the file."
+        },
+        {
+          "tag": "Fixed",
+          "text": "AI adds fewer letters, numbers or logos that the garment does not have."
+        },
+        {
+          "tag": "Fixed",
+          "text": "Đổi Pose picks up a person from the background photo less often."
+        },
+        {
+          "tag": "Fixed",
+          "text": "Packshot follows the item named in the note."
+        },
+        {
+          "tag": "Better",
+          "text": "The home page now shows Emage's AI model, Sienna."
+        }
+      ]
+    },
+    "image": "images/2.7.1-home-desktop.jpg",
+    "alt": {
+      "vi": "Trang chủ Emage AI với các ảnh người mẫu AI Sienna",
+      "en": "Emage AI home page with photos of the AI model Sienna"
+    }
+  },
+  {
+    "version": "2.7.0",
+    "date": "2026-12-23",
+    "era": "Emage AI",
+    "title": {
+      "vi": "Khớp màu theo ảnh mẫu",
+      "en": "Match colours to a sample photo"
+    },
+    "items": {
+      "vi": [
+        {
+          "tag": "Mới",
+          "text": "Khớp màu: chỉnh màu ảnh theo 1–3 ảnh mẫu, không tốn credit."
+        },
+        {
+          "tag": "Mới",
+          "text": "Lưu bộ màu ưng ý thành Phong cách chụp để dùng lại."
+        },
+        {
+          "tag": "Mới",
+          "text": "Chia ảnh người mẫu thành từng bộ, mỗi lượt chỉ lấy mặt trong một bộ."
+        },
+        {
+          "tag": "Tốt hơn",
+          "text": "Sửa tiếp sau Makeup & Tóc vẫn giữ gương mặt vừa trang điểm."
+        }
+      ],
+      "en": [
+        {
+          "tag": "New",
+          "text": "Khớp màu: grade a photo after 1–3 samples, at no credit cost."
+        },
+        {
+          "tag": "New",
+          "text": "Save a look you like as a shooting style and reuse it."
+        },
+        {
+          "tag": "New",
+          "text": "Split a model's photos into sets; each run takes the face from one set."
+        },
+        {
+          "tag": "Better",
+          "text": "Editing after Makeup & Tóc keeps the face you just styled."
+        }
+      ]
+    }
+  },
+  {
+    "version": "2.6.0",
+    "date": "2026-12-16",
+    "era": "Emage AI",
+    "title": {
+      "vi": "Vóc dáng người mẫu đúng hơn",
+      "en": "More accurate body shapes"
+    },
+    "items": {
+      "vi": [
+        {
+          "tag": "Tốt hơn",
+          "text": "Người mẫu AI có tỷ lệ đầu và thân tự nhiên hơn."
+        },
+        {
+          "tag": "Mới",
+          "text": "Nhập số đo người mẫu để đồ lên đúng vóc dáng đó."
+        },
+        {
+          "tag": "Mới",
+          "text": "AI đọc moodboard và viết sẵn ghi chú cho người mẫu mới."
+        }
+      ],
+      "en": [
+        {
+          "tag": "Better",
+          "text": "AI models have more natural head-to-body proportions."
+        },
+        {
+          "tag": "New",
+          "text": "Enter the model's measurements so clothes fit that body."
+        },
+        {
+          "tag": "New",
+          "text": "AI reads a moodboard and drafts the notes for a new model."
+        }
+      ]
+    }
+  },
+  {
+    "version": "2.5.0",
+    "date": "2026-12-13",
+    "era": "Emage AI",
+    "title": {
+      "vi": "Người mẫu AI của riêng shop, cài lên điện thoại",
+      "en": "Your own AI model, and an app on your phone"
+    },
+    "items": {
+      "vi": [
+        {
+          "tag": "Mới",
+          "text": "Tạo nhân vật AI: một người mẫu có 10 ảnh, gồm 6 góc mặt và 4 ảnh toàn thân."
+        },
+        {
+          "tag": "Mới",
+          "text": "Duyệt ảnh chính diện trước, ưng rồi mới tạo các góc còn lại."
+        },
+        {
+          "tag": "Mới",
+          "text": "Cài Emage AI lên màn hình chính của Android và iPhone."
+        }
+      ],
+      "en": [
+        {
+          "tag": "New",
+          "text": "Create an AI model with 10 photos: 6 of the face and 4 full body."
+        },
+        {
+          "tag": "New",
+          "text": "Approve the front photo first, then create the other angles."
+        },
+        {
+          "tag": "New",
+          "text": "Install Emage AI on the home screen of Android and iPhone."
+        }
+      ]
+    }
+  },
+  {
+    "version": "2.4.0",
+    "date": "2026-12-06",
+    "era": "Emage AI",
+    "title": {
+      "vi": "Trang chủ mới, ảnh hiện nhanh hơn",
+      "en": "New home page, faster photos"
+    },
+    "items": {
+      "vi": [
+        {
+          "tag": "Tốt hơn",
+          "text": "Trang chủ làm lại: từng tính năng có ảnh trước và sau."
+        },
+        {
+          "tag": "Tốt hơn",
+          "text": "Ảnh kết quả hiện nhanh hơn nhờ bản xem nhỏ nhẹ hơn."
+        }
+      ],
+      "en": [
+        {
+          "tag": "Better",
+          "text": "Rebuilt home page: each feature shows before and after."
+        },
+        {
+          "tag": "Better",
+          "text": "Results appear sooner thanks to lighter previews."
+        }
+      ]
+    }
+  },
+  {
+    "version": "2.3.0",
+    "date": "2026-12-01",
+    "era": "Emage AI",
+    "title": {
+      "vi": "Mẫu trend, đăng nhập bằng email",
+      "en": "Trend templates and email sign-in"
+    },
+    "items": {
+      "vi": [
+        {
+          "tag": "Mới",
+          "text": "Mẫu trend: chọn một kiểu ảnh đang được ưa chuộng rồi đưa đồ của shop vào."
+        },
+        {
+          "tag": "Mới",
+          "text": "Đăng nhập bằng email và mã, không cần tài khoản Google."
+        }
+      ],
+      "en": [
+        {
+          "tag": "New",
+          "text": "Trend templates: pick a popular photo style and put the shop's clothes in it."
+        },
+        {
+          "tag": "New",
+          "text": "Sign in with email and a code, no Google account needed."
+        }
+      ]
+    }
+  },
+  {
+    "version": "2.2.0",
+    "date": "2026-11-27",
+    "era": "Emage AI",
+    "title": {
+      "vi": "Phóng to 4×, preset màu, chọn góc packshot",
+      "en": "4× upscale, colour presets, packshot angles"
+    },
+    "items": {
+      "vi": [
+        {
+          "tag": "Mới",
+          "text": "Upscale 2× hoặc 4× ngay dưới ảnh kết quả."
+        },
+        {
+          "tag": "Mới",
+          "text": "19 preset màu, áp được cho cả phiên."
+        },
+        {
+          "tag": "Mới",
+          "text": "Packshot chọn được mặt trước, mặt sau hoặc nghiêng."
+        },
+        {
+          "tag": "Tốt hơn",
+          "text": "Chọn một món trong Kho, các góc khác của món đó tự đi kèm."
+        },
+        {
+          "tag": "Tốt hơn",
+          "text": "Canvas gọn hơn, hoàn tác được và kiểm tra ảnh trước khi chạy."
+        }
+      ],
+      "en": [
+        {
+          "tag": "New",
+          "text": "Upscale 2× or 4× right under the result."
+        },
+        {
+          "tag": "New",
+          "text": "19 colour presets that can apply to a whole session."
+        },
+        {
+          "tag": "New",
+          "text": "Packshots can show the front, the back or an angle."
+        },
+        {
+          "tag": "Better",
+          "text": "Pick an item from the Wardrobe and its other angles come along."
+        },
+        {
+          "tag": "Better",
+          "text": "A tidier Canvas with undo and an input check before running."
+        }
+      ]
+    }
+  },
+  {
+    "version": "2.1.0",
+    "date": "2026-11-24",
+    "era": "Emage AI",
+    "title": {
+      "vi": "Studio ảnh bố cục mới",
+      "en": "A new Photo Studio layout"
+    },
+    "items": {
+      "vi": [
+        {
+          "tag": "Tốt hơn",
+          "text": "Chọn việc bên trái, xem ảnh ở giữa, các lượt trước nằm thành dải bên dưới."
+        },
+        {
+          "tag": "Mới",
+          "text": "Xem ảnh trên nền trắng, xám hoặc đen và so với ảnh sản phẩm."
+        },
+        {
+          "tag": "Mới",
+          "text": "Trang chủ mới và blog hướng dẫn tại emageai.studio/blog."
+        }
+      ],
+      "en": [
+        {
+          "tag": "Better",
+          "text": "Pick the job on the left, view in the middle, past runs in a strip below."
+        },
+        {
+          "tag": "New",
+          "text": "View results on white, grey or black and compare with the product photo."
+        },
+        {
+          "tag": "New",
+          "text": "A new home page, and guides at emageai.studio/blog."
+        }
+      ]
+    }
+  },
+  {
+    "version": "2.0.0",
+    "date": "2026-11-16",
+    "era": "Emage AI",
+    "title": {
+      "vi": "MUSE Studio đổi tên thành Emage AI",
+      "en": "MUSE Studio becomes Emage AI"
+    },
+    "items": {
+      "vi": [
+        {
+          "tag": "Mới",
+          "text": "Emage AI là tên mới, tài khoản và ảnh cũ giữ nguyên."
+        },
+        {
+          "tag": "Mới",
+          "text": "Lắp đèn trong Canvas: đặt đèn trên sơ đồ, xem trước 3D, có 5 bộ đèn sẵn."
+        }
+      ],
+      "en": [
+        {
+          "tag": "New",
+          "text": "Emage AI is the new name; accounts and photos stay as they were."
+        },
+        {
+          "tag": "New",
+          "text": "Lighting in Canvas: place lights on a diagram, preview in 3D, 5 ready setups."
+        }
+      ]
+    }
+  },
+  {
+    "version": "1.4.0",
+    "date": "2026-11-06",
+    "era": "MUSE Studio",
+    "title": {
+      "vi": "Canvas: nối các bước trên một bảng",
+      "en": "Canvas: connect the steps on one board"
+    },
+    "items": {
+      "vi": [
+        {
+          "tag": "Mới",
+          "text": "Canvas: nối ảnh, câu lệnh và bước tạo thành một chuỗi."
+        },
+        {
+          "tag": "Mới",
+          "text": "Chạy cả bảng một lần và thấy trước số credit tối đa."
+        }
+      ],
+      "en": [
+        {
+          "tag": "New",
+          "text": "Canvas: link photos, instructions and creation steps into a chain."
+        },
+        {
+          "tag": "New",
+          "text": "Run the whole board at once and see the maximum credits first."
+        }
+      ]
+    }
+  },
+  {
+    "version": "1.3.0",
+    "date": "2026-10-30",
+    "era": "MUSE Studio",
+    "title": {
+      "vi": "Lên Model chạy theo từng bước",
+      "en": "On-model photos, step by step"
+    },
+    "items": {
+      "vi": [
+        {
+          "tag": "Mới",
+          "text": "Lên Model hỏng ở bước nào thì thử lại đúng bước đó."
+        },
+        {
+          "tag": "Mới",
+          "text": "Thêm ô phụ kiện và ô góc mặt của người mẫu."
+        },
+        {
+          "tag": "Tốt hơn",
+          "text": "Không lấy nhầm mặt khi ảnh sản phẩm có người khác mặc."
+        },
+        {
+          "tag": "Mới",
+          "text": "Chấm 1–5 sao và báo lỗi cho từng ảnh."
+        }
+      ],
+      "en": [
+        {
+          "tag": "New",
+          "text": "If one step of Lên Model fails, only that step is run again."
+        },
+        {
+          "tag": "New",
+          "text": "New inputs for accessories and for the model's face angles."
+        },
+        {
+          "tag": "Better",
+          "text": "No mixed-up face when someone else wears the product in its photo."
+        },
+        {
+          "tag": "New",
+          "text": "Rate each photo from 1 to 5 stars and report problems."
+        }
+      ]
+    }
+  },
+  {
+    "version": "1.2.0",
+    "date": "2026-10-18",
+    "era": "MUSE Studio",
+    "title": {
+      "vi": "Giữ đúng gương mặt hơn",
+      "en": "Faces stay closer to the model"
+    },
+    "items": {
+      "vi": [
+        {
+          "tag": "Mới",
+          "text": "Nút Sửa tiếp nằm ngay dưới mỗi ảnh."
+        },
+        {
+          "tag": "Tốt hơn",
+          "text": "Mỗi ảnh ra được so khuôn mặt với ảnh gốc của người mẫu."
+        },
+        {
+          "tag": "Tốt hơn",
+          "text": "AI tự chọn góc mặt khớp với hướng nhìn của ảnh cần tạo."
+        }
+      ],
+      "en": [
+        {
+          "tag": "New",
+          "text": "A Sửa tiếp (keep editing) button sits under every photo."
+        },
+        {
+          "tag": "Better",
+          "text": "Each result has its face compared with the model's own photos."
+        },
+        {
+          "tag": "Better",
+          "text": "AI picks the face angle that matches the photo being made."
+        }
+      ]
+    }
+  },
+  {
+    "version": "1.1.0",
+    "date": "2026-10-15",
+    "era": "MUSE Studio",
+    "title": {
+      "vi": "Giao diện mới, dùng được trên điện thoại",
+      "en": "New interface that works on a phone"
+    },
+    "items": {
+      "vi": [
+        {
+          "tag": "Mới",
+          "text": "Trang Tổng quan dẫn từng bước: Kho, Người mẫu, rồi Ảnh."
+        },
+        {
+          "tag": "Mới",
+          "text": "Trên điện thoại có thanh tab dưới đáy và Studio vừa màn hình."
+        },
+        {
+          "tag": "Mới",
+          "text": "Mở được nhiều phiên làm việc trong Studio."
+        },
+        {
+          "tag": "Tốt hơn",
+          "text": "Mọi trang dùng chung một kiểu: nền trắng, một màu nhấn."
+        }
+      ],
+      "en": [
+        {
+          "tag": "New",
+          "text": "The Overview page leads step by step: Wardrobe, Models, then Photos."
+        },
+        {
+          "tag": "New",
+          "text": "Phones get a bottom tab bar and a Studio that fits the screen."
+        },
+        {
+          "tag": "New",
+          "text": "Keep several working sessions in the Studio."
+        },
+        {
+          "tag": "Better",
+          "text": "Every page shares one look: white background, one accent colour."
+        }
+      ]
+    }
+  },
+  {
+    "version": "1.0.0",
+    "date": "2026-09-28",
+    "era": "MUSE Studio",
+    "title": {
+      "vi": "MUSE Studio: tạo ảnh trong một khung chat",
+      "en": "MUSE Studio: create photos in one chat"
+    },
+    "items": {
+      "vi": [
+        {
+          "tag": "Mới",
+          "text": "Thả ảnh, chọn chế độ, bấm gửi: mọi việc với ảnh nằm trong một khung chat."
+        },
+        {
+          "tag": "Mới",
+          "text": "Ảnh đầu vào mờ hoặc quá nhỏ được báo trước khi tạo."
+        },
+        {
+          "tag": "Mới",
+          "text": "Thử đồ của KYE chuyển sang MUSE Studio."
+        }
+      ],
+      "en": [
+        {
+          "tag": "New",
+          "text": "Add photos, pick a mode, send: every photo job lives in one chat."
+        },
+        {
+          "tag": "New",
+          "text": "Blurry or tiny input photos are flagged before anything is created."
+        },
+        {
+          "tag": "New",
+          "text": "KYE's try-on moved into MUSE Studio."
+        }
+      ]
+    }
+  },
+  {
+    "version": "0.8.0",
+    "date": "2026-08-22",
+    "era": "KYE",
+    "title": {
+      "vi": "Tìm trong kho nhanh hơn",
+      "en": "Much faster library search"
+    },
+    "items": {
+      "vi": [
+        {
+          "tag": "Tốt hơn",
+          "text": "Tìm trong kho hơn 12.000 ảnh còn khoảng 1,2 giây, trước đây khoảng 46 giây."
+        }
+      ],
+      "en": [
+        {
+          "tag": "Better",
+          "text": "Searching over 12,000 photos takes about 1.2 seconds, down from about 46."
+        }
+      ]
+    }
+  },
+  {
+    "version": "0.7.0",
+    "date": "2026-06-19",
+    "era": "KYE",
+    "title": {
+      "vi": "Chọn bối cảnh, sửa tiếp trên ảnh",
+      "en": "Choose a scene, refine a result"
+    },
+    "items": {
+      "vi": [
+        {
+          "tag": "Mới",
+          "text": "Chọn bối cảnh: để AI chọn, tả bằng chữ hoặc tải ảnh lên."
+        },
+        {
+          "tag": "Mới",
+          "text": "Sửa tiếp trên ảnh vừa tạo, không phải làm lại từ đầu."
+        },
+        {
+          "tag": "Tốt hơn",
+          "text": "Tìm kiếm phân biệt dấu tiếng Việt: \"áo bông\" không còn lẫn với \"tay bồng\"."
+        }
+      ],
+      "en": [
+        {
+          "tag": "New",
+          "text": "Choose the scene: let AI pick, describe it, or upload a photo."
+        },
+        {
+          "tag": "New",
+          "text": "Refine a finished photo instead of starting over."
+        },
+        {
+          "tag": "Better",
+          "text": "Search respects Vietnamese accents: \"áo bông\" no longer matches \"tay bồng\"."
+        }
+      ]
+    }
+  },
+  {
+    "version": "0.6.0",
+    "date": "2026-04-19",
+    "era": "KYE",
+    "title": {
+      "vi": "Giao diện nền sáng",
+      "en": "Light interface"
+    },
+    "items": {
+      "vi": [
+        {
+          "tag": "Tốt hơn",
+          "text": "Giao diện chuyển từ nền đen sang nền trắng, chữ dễ đọc hơn."
+        },
+        {
+          "tag": "Mới",
+          "text": "Cắt ảnh ngay trong app trước khi lưu."
+        },
+        {
+          "tag": "Mới",
+          "text": "Chia sẻ moodboard để cả đội cùng xem."
+        }
+      ],
+      "en": [
+        {
+          "tag": "Better",
+          "text": "The interface moved from black to white, with easier text."
+        },
+        {
+          "tag": "New",
+          "text": "Crop photos in the app before saving."
+        },
+        {
+          "tag": "New",
+          "text": "Share a moodboard with the team."
+        }
+      ]
+    }
+  },
+  {
+    "version": "0.5.0",
+    "date": "2026-03-07",
+    "era": "KYE",
+    "title": {
+      "vi": "Moodboard và thử cả bộ",
+      "en": "Moodboards and full-outfit try-on"
+    },
+    "items": {
+      "vi": [
+        {
+          "tag": "Mới",
+          "text": "Moodboard: ghim ảnh từ kho thành bảng ý tưởng."
+        },
+        {
+          "tag": "Mới",
+          "text": "Thử nhiều món cùng lúc trên một người mẫu."
+        }
+      ],
+      "en": [
+        {
+          "tag": "New",
+          "text": "Moodboards: pin library photos onto an idea board."
+        },
+        {
+          "tag": "New",
+          "text": "Try several garments on one model at the same time."
+        }
+      ]
+    }
+  },
+  {
+    "version": "0.4.0",
+    "date": "2026-02-28",
+    "era": "KYE",
+    "title": {
+      "vi": "Tải ảnh hàng loạt, tìm bằng ảnh",
+      "en": "Bulk upload and search by photo"
+    },
+    "items": {
+      "vi": [
+        {
+          "tag": "Mới",
+          "text": "Kéo thả nhiều ảnh một lượt và xem được tiến độ."
+        },
+        {
+          "tag": "Mới",
+          "text": "Tìm món đồ trong kho bằng một tấm ảnh."
+        },
+        {
+          "tag": "Mới",
+          "text": "Ảnh cùng một món tự gom thành nhóm."
+        }
+      ],
+      "en": [
+        {
+          "tag": "New",
+          "text": "Drag in many photos at once and follow the progress."
+        },
+        {
+          "tag": "New",
+          "text": "Find an item in the library with a photo."
+        },
+        {
+          "tag": "New",
+          "text": "Photos of the same item are grouped by themselves."
+        }
+      ]
+    }
+  },
+  {
+    "version": "0.3.0",
+    "date": "2026-01-11",
+    "era": "KYE",
+    "title": {
+      "vi": "Trang giới thiệu và đăng nhập mới",
+      "en": "New landing and sign-in pages"
+    },
+    "items": {
+      "vi": [
+        {
+          "tag": "Mới",
+          "text": "Trang giới thiệu và trang đăng nhập mới, xem được trên điện thoại."
+        },
+        {
+          "tag": "Mới",
+          "text": "Hướng dẫn tiếng Việt cho kho ảnh và thử đồ."
+        },
+        {
+          "tag": "Tốt hơn",
+          "text": "Bấm vào ảnh trong kho để xem lớn và sửa thông tin ngay tại đó."
+        }
+      ],
+      "en": [
+        {
+          "tag": "New",
+          "text": "New landing and sign-in pages that also fit a phone."
+        },
+        {
+          "tag": "New",
+          "text": "Vietnamese guides for the library and try-on."
+        },
+        {
+          "tag": "Better",
+          "text": "Click a library photo to see it large and edit its details in place."
+        }
+      ]
+    }
+  },
+  {
+    "version": "0.2.0",
+    "date": "2025-11-21",
+    "era": "KYE",
+    "title": {
+      "vi": "Fashion Studio và thư viện người mẫu",
+      "en": "Fashion Studio and a model library"
+    },
+    "items": {
+      "vi": [
+        {
+          "tag": "Mới",
+          "text": "Fashion Studio: chọn người mẫu, quần áo, túi, giày, trang sức rồi tạo ảnh."
+        },
+        {
+          "tag": "Mới",
+          "text": "Thư viện người mẫu: lưu một lần, chọn lại cho những bộ ảnh sau."
+        }
+      ],
+      "en": [
+        {
+          "tag": "New",
+          "text": "Fashion Studio: pick a model, clothes, bag, shoes and jewellery, then create."
+        },
+        {
+          "tag": "New",
+          "text": "Model library: save a model once and reuse them in later shoots."
+        }
+      ]
+    }
+  },
+  {
+    "version": "0.1.0",
+    "date": "2025-11-14",
+    "era": "KYE",
+    "title": {
+      "vi": "KYE ra đời: kho ảnh và thử đồ bằng AI",
+      "en": "KYE begins: photo library and AI try-on"
+    },
+    "items": {
+      "vi": [
+        {
+          "tag": "Mới",
+          "text": "Kho ảnh tự gắn thẻ tiếng Việt cho màu, chất liệu và kiểu dáng."
+        },
+        {
+          "tag": "Mới",
+          "text": "Thử đồ: ghép một món đồ lên ảnh người mẫu."
+        },
+        {
+          "tag": "Mới",
+          "text": "Tạo bộ ảnh từ ảnh người mẫu, quần áo, giày và phụ kiện."
+        }
+      ],
+      "en": [
+        {
+          "tag": "New",
+          "text": "The photo library tags colour, fabric and style in Vietnamese by itself."
+        },
+        {
+          "tag": "New",
+          "text": "Try-on: put a garment on a photo of a model."
+        },
+        {
+          "tag": "New",
+          "text": "Build a photoshoot from pictures of the model, clothes, shoes and accessories."
+        }
+      ]
+    }
+  }
+]

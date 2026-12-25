@@ -1,0 +1,44 @@
+name: Release notes
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-notes-${{ github.ref }}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/release.mjs check
+
+  publish:
+    needs: check
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Make a GitHub Release for every version without one
+        run: |
+          set -euo pipefail
+          gh release list --limit 1000 --json tagName --jq '.[].tagName' > done.txt
+          newest=$(node scripts/release.mjs list | tail -1 | cut -f1)
+          node scripts/release.mjs list | while IFS=$'\t' read -r version title; do
+            grep -qxF "v$version" done.txt && continue
+            node scripts/release.mjs notes "$version" > body.md
+            latest=false; [ "$version" = "$newest" ] && latest=true
+            gh release create "v$version" --target "$GITHUB_SHA" --title "$title" --notes-file body.md --latest="$latest"
+          done
