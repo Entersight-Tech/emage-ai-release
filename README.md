@@ -6,26 +6,23 @@
 
 **Emage AI là phòng chụp AI cho thời trang, sản phẩm của Entersight (tên cũ MUSE Studio).** Từ ảnh sản phẩm, Emage AI tạo ảnh người mẫu mặc đúng bộ đồ đó, rồi đổi dáng, đổi nền, trang điểm và xuất packshot.
 
-[Trang chủ](https://emageai.studio/?utm_source=github&utm_medium=referral&utm_campaign=release-repo) · [Đăng ký trải nghiệm](https://emageai.studio/contact?utm_source=github&utm_medium=referral&utm_campaign=release-repo) · [Blog](https://emageai.studio/blog?utm_source=github&utm_medium=referral&utm_campaign=release-repo) · [Lịch sử cập nhật](CHANGELOG.md) · [English](README.en.md)
+[Trang chủ](https://emageai.studio/?utm_source=github&utm_medium=referral&utm_campaign=release-repo) · [Đăng ký trải nghiệm](https://emageai.studio/contact?utm_source=github&utm_medium=referral&utm_campaign=release-repo) · [Blog](https://emageai.studio/blog?utm_source=github&utm_medium=referral&utm_campaign=release-repo) · [Có gì mới trên web](https://emageai.studio/co-gi-moi?utm_source=github&utm_medium=referral&utm_campaign=release-repo) · [Lịch sử cập nhật](CHANGELOG.md) · [English](README.en.md)
 
 ## Mới cập nhật
 
 <!-- release:notes -->
-### 2.7.1 · 25/12/2026 · File ảnh có nhãn AI, ít chữ lạ trên áo hơn
+### 2.7.2 · 26/12/2026 · Trang Có gì mới: xem từng bản cập nhật Emage AI
 
-- **Mới:** Ảnh tạo trong Studio và ảnh Upscale có sẵn nhãn nguồn AI trong file.
-- **Sửa lỗi:** Giảm việc AI tự thêm chữ, số hoặc logo không có trên món đồ.
-- **Sửa lỗi:** Giảm việc Đổi Pose lấy nhầm người trong ảnh bối cảnh.
-- **Sửa lỗi:** Packshot làm theo món được nhắc trong ô ghi chú.
-- **Tốt hơn:** Trang chủ dùng ảnh người mẫu AI Sienna.
+- **Mới:** Trang Có gì mới trên emageai.studio liệt kê các bản cập nhật từ 2.0.0, bản mới nhất ở trên.
+- **Tốt hơn:** Mở trang này từ mục Có gì mới ở chân trang chủ.
 
 **Các bản trước**
 
+- **2.7.1** (25/12/2026): File ảnh có nhãn AI, ít chữ lạ trên áo hơn
 - **2.7.0** (23/12/2026): Khớp màu theo ảnh mẫu
 - **2.6.0** (16/12/2026): Vóc dáng người mẫu đúng hơn
 - **2.5.0** (13/12/2026): Người mẫu AI của riêng shop, cài lên điện thoại
 - **2.4.0** (06/12/2026): Trang chủ mới, ảnh hiện nhanh hơn
-- **2.3.0** (01/12/2026): Mẫu trend, đăng nhập bằng email
 
 [Xem toàn bộ lịch sử](CHANGELOG.md)
 <!-- /release:notes -->

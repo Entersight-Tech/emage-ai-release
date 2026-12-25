@@ -4,6 +4,13 @@ Newest first. [Tiếng Việt](CHANGELOG.md)
 
 2.x is Emage AI, 1.x is MUSE Studio, 0.x is KYE. Versions before 2.7.1 were numbered afterwards, on 25/12/2026, from the date each feature was built.
 
+## 2.7.2 · 26/12/2026 · A page on the website lists every Emage AI update
+
+- **New:** The Có gì mới page on emageai.studio lists updates since 2.0.0, newest first (in Vietnamese).
+- **Better:** Open it from Có gì mới at the bottom of the home page.
+
+![The Emage AI update page, newest version on top, list of versions on the right](images/2.7.2-whats-new.jpg)
+
 ## 2.7.1 · 25/12/2026 · AI label inside the file, fewer stray letters
 
 - **New:** Studio and upscaled photos now carry an AI source label inside the file.

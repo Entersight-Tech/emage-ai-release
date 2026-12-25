@@ -1,5 +1,41 @@
 [
   {
+    "version": "2.7.2",
+    "date": "2026-12-26",
+    "era": "Emage AI",
+    "title": {
+      "vi": "Trang Có gì mới: xem từng bản cập nhật Emage AI",
+      "en": "A page on the website lists every Emage AI update"
+    },
+    "items": {
+      "vi": [
+        {
+          "tag": "Mới",
+          "text": "Trang Có gì mới trên emageai.studio liệt kê các bản cập nhật từ 2.0.0, bản mới nhất ở trên."
+        },
+        {
+          "tag": "Tốt hơn",
+          "text": "Mở trang này từ mục Có gì mới ở chân trang chủ."
+        }
+      ],
+      "en": [
+        {
+          "tag": "New",
+          "text": "The Có gì mới page on emageai.studio lists updates since 2.0.0, newest first (in Vietnamese)."
+        },
+        {
+          "tag": "Better",
+          "text": "Open it from Có gì mới at the bottom of the home page."
+        }
+      ]
+    },
+    "image": "images/2.7.2-whats-new.jpg",
+    "alt": {
+      "vi": "Trang Có gì mới của Emage AI, bản mới nhất ở trên cùng, danh sách các bản ở bên phải",
+      "en": "The Emage AI update page, newest version on top, list of versions on the right"
+    }
+  },
+  {
     "version": "2.7.1",
     "date": "2026-12-25",
     "era": "Emage AI",
