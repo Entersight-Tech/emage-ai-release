@@ -6,26 +6,23 @@
 
 **Emage AI is an AI fashion photo studio for Vietnamese fashion sellers, made by Entersight (formerly MUSE Studio).** It turns product photos into on-model photos of the same garment, then changes poses, backgrounds and makeup, and exports clean packshots.
 
-[Website](https://emageai.studio/?utm_source=github&utm_medium=referral&utm_campaign=release-repo) · [Request access](https://emageai.studio/contact?utm_source=github&utm_medium=referral&utm_campaign=release-repo) · [Blog](https://emageai.studio/blog?utm_source=github&utm_medium=referral&utm_campaign=release-repo) · [Changelog](CHANGELOG.en.md) · [Tiếng Việt](README.md)
+[Website](https://emageai.studio/?utm_source=github&utm_medium=referral&utm_campaign=release-repo) · [Request access](https://emageai.studio/contact?utm_source=github&utm_medium=referral&utm_campaign=release-repo) · [Blog](https://emageai.studio/blog?utm_source=github&utm_medium=referral&utm_campaign=release-repo) · [Updates page (Vietnamese)](https://emageai.studio/co-gi-moi?utm_source=github&utm_medium=referral&utm_campaign=release-repo) · [Changelog](CHANGELOG.en.md) · [Tiếng Việt](README.md)
 
 ## Latest update
 
 <!-- release:notes -->
-### 2.7.1 · 25/12/2026 · AI label inside the file, fewer stray letters
+### 2.7.2 · 26/12/2026 · A page on the website lists every Emage AI update
 
-- **New:** Studio and upscaled photos now carry an AI source label inside the file.
-- **Fixed:** AI adds fewer letters, numbers or logos that the garment does not have.
-- **Fixed:** Đổi Pose picks up a person from the background photo less often.
-- **Fixed:** Packshot follows the item named in the note.
-- **Better:** The home page now shows Emage's AI model, Sienna.
+- **New:** The Có gì mới page on emageai.studio lists updates since 2.0.0, newest first (in Vietnamese).
+- **Better:** Open it from Có gì mới at the bottom of the home page.
 
 **Earlier updates**
 
+- **2.7.1** (25/12/2026): AI label inside the file, fewer stray letters
 - **2.7.0** (23/12/2026): Match colours to a sample photo
 - **2.6.0** (16/12/2026): More accurate body shapes
 - **2.5.0** (13/12/2026): Your own AI model, and an app on your phone
 - **2.4.0** (06/12/2026): New home page, faster photos
-- **2.3.0** (01/12/2026): Trend templates and email sign-in
 
 [See the full history](CHANGELOG.en.md)
 <!-- /release:notes -->
