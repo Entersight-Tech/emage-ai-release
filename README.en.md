@@ -11,18 +11,17 @@
 ## Latest update
 
 <!-- release:notes -->
-### 2.7.2 · 26/12/2026 · A page on the website lists every Emage AI update
+### 2.7.3 · 01/01/2027 · Filtering by colour in Kho đồ finds the right items
 
-- **New:** The Có gì mới page on emageai.studio lists updates since 2.0.0, newest first (in Vietnamese).
-- **Better:** Open it from Có gì mới at the bottom of the home page.
+- **Fixed:** In Kho đồ (the wardrobe), picking a colour under Màu sắc shows those items; it used to show 0 results.
 
 **Earlier updates**
 
+- **2.7.2** (26/12/2026): A page on the website lists every Emage AI update
 - **2.7.1** (25/12/2026): AI label inside the file, fewer stray letters
 - **2.7.0** (23/12/2026): Match colours to a sample photo
 - **2.6.0** (16/12/2026): More accurate body shapes
 - **2.5.0** (13/12/2026): Your own AI model, and an app on your phone
-- **2.4.0** (06/12/2026): New home page, faster photos
 
 [See the full history](CHANGELOG.en.md)
 <!-- /release:notes -->
