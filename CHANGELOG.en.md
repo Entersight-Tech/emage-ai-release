@@ -4,6 +4,10 @@ Newest first. [Tiếng Việt](CHANGELOG.md)
 
 2.x is Emage AI, 1.x is MUSE Studio, 0.x is KYE. Versions before 2.7.1 were numbered afterwards, on 25/12/2026, from the date each feature was built.
 
+## 2.7.3 · 01/01/2027 · Filtering by colour in Kho đồ finds the right items
+
+- **Fixed:** In Kho đồ (the wardrobe), picking a colour under Màu sắc shows those items; it used to show 0 results.
+
 ## 2.7.2 · 26/12/2026 · A page on the website lists every Emage AI update
 
 - **New:** The Có gì mới page on emageai.studio lists updates since 2.0.0, newest first (in Vietnamese).

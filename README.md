@@ -11,18 +11,17 @@
 ## Mới cập nhật
 
 <!-- release:notes -->
-### 2.7.2 · 26/12/2026 · Trang Có gì mới: xem từng bản cập nhật Emage AI
+### 2.7.3 · 01/01/2027 · Lọc theo màu trong Kho đồ ra đúng món
 
-- **Mới:** Trang Có gì mới trên emageai.studio liệt kê các bản cập nhật từ 2.0.0, bản mới nhất ở trên.
-- **Tốt hơn:** Mở trang này từ mục Có gì mới ở chân trang chủ.
+- **Sửa lỗi:** Trong Kho đồ, chọn Màu sắc là ra các món có màu đó; trước đây kho có đồ mà vẫn ra 0 kết quả.
 
 **Các bản trước**
 
+- **2.7.2** (26/12/2026): Trang Có gì mới: xem từng bản cập nhật Emage AI
 - **2.7.1** (25/12/2026): File ảnh có nhãn AI, ít chữ lạ trên áo hơn
 - **2.7.0** (23/12/2026): Khớp màu theo ảnh mẫu
 - **2.6.0** (16/12/2026): Vóc dáng người mẫu đúng hơn
 - **2.5.0** (13/12/2026): Người mẫu AI của riêng shop, cài lên điện thoại
-- **2.4.0** (06/12/2026): Trang chủ mới, ảnh hiện nhanh hơn
 
 [Xem toàn bộ lịch sử](CHANGELOG.md)
 <!-- /release:notes -->

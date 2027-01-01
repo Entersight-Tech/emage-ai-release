@@ -4,6 +4,10 @@ Mới nhất ở trên. [English](CHANGELOG.en.md)
 
 Bản 2.x là Emage AI, 1.x là MUSE Studio, 0.x là KYE. Số phiên bản trước 2.7.1 được đặt lại ngày 25/12/2026 theo ngày phát triển từng tính năng.
 
+## 2.7.3 · 01/01/2027 · Lọc theo màu trong Kho đồ ra đúng món
+
+- **Sửa lỗi:** Trong Kho đồ, chọn Màu sắc là ra các món có màu đó; trước đây kho có đồ mà vẫn ra 0 kết quả.
+
 ## 2.7.2 · 26/12/2026 · Trang Có gì mới: xem từng bản cập nhật Emage AI
 
 - **Mới:** Trang Có gì mới trên emageai.studio liệt kê các bản cập nhật từ 2.0.0, bản mới nhất ở trên.

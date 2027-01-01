@@ -1,5 +1,28 @@
 [
   {
+    "version": "2.7.3",
+    "date": "2027-01-01",
+    "era": "Emage AI",
+    "title": {
+      "vi": "Lọc theo màu trong Kho đồ ra đúng món",
+      "en": "Filtering by colour in Kho đồ finds the right items"
+    },
+    "items": {
+      "vi": [
+        {
+          "tag": "Sửa lỗi",
+          "text": "Trong Kho đồ, chọn Màu sắc là ra các món có màu đó; trước đây kho có đồ mà vẫn ra 0 kết quả."
+        }
+      ],
+      "en": [
+        {
+          "tag": "Fixed",
+          "text": "In Kho đồ (the wardrobe), picking a colour under Màu sắc shows those items; it used to show 0 results."
+        }
+      ]
+    }
+  },
+  {
     "version": "2.7.2",
     "date": "2026-12-26",
     "era": "Emage AI",
